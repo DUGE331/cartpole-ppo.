@@ -1,6 +1,6 @@
 🏋️ CartPole PPO Reinforcement Learning Project
 📌 Overview
-<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/fe4092ba-5c8a-4388-aa77-07a6721e6b86" />
+<img width="1337" height="604" alt="image" src="https://github.com/user-attachments/assets/a500fc7f-183d-49a5-9f97-630534089080" />
 
 This project demonstrates the application of Reinforcement Learning (RL) using Proximal Policy Optimization (PPO) to solve the classic CartPole-v1 control problem provided by Gymnasium
 .
@@ -121,4 +121,5 @@ See requirements.txt:
 gymnasium
 stable-baselines3[extra]
 pygame
+
 
