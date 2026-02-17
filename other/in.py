@@ -39,3 +39,4 @@ while True:
     #if terminated or truncated:
      #   env.reset() 
 
+#To run use cd "c:\Users\strep\Desktop\comp science\codenetwork ai babysteps\other" & python in.py then a new py window will open with it. 
